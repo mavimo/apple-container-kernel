@@ -84,7 +84,7 @@ jobs:
           if-no-files-found: error
 
       - name: Add comment with kernel build info
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: kernel-${{ matrix.series }}
           message: |
